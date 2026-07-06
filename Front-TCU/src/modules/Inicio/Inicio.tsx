@@ -79,6 +79,7 @@ const Inicio = () => {
                 {
                     (infoChart).map((opcion) => (
                         <button
+                            type="button"
                             key={opcion}
                             className={`border border-[#A888D0] rounded-md px-4 py-2 font-semibold text-sm transition-all duration-200 ease-in-out ${filtroMonths === opcion ? "bg-[#A888D0] text-white" : "text-[#A888D0] hover:bg-[#A888D0] hover:text-white"}`}
                             onClick={() => setFiltroMonths(opcion)}
